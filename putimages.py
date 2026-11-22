@@ -18,6 +18,14 @@ images=[('image1.jpg','Lebron James'),
       ('image6.jpg','Taylor Swift'),
       ('image7.jpg','Sabrina Carpenter'),
       ('image8.jpg','Sabrina Carpenter'),
+      ('image9.jpg','Gehlee Dangca'),
+      ('image10.jpg','Gehlee Dangca'),
+      ('image11.jpg','Jeo Ong'),
+      ('image12.jpg','Jeo Ong'),
+      ('image13.jpg','Pia Wurtzbach'),
+      ('image14.jpg','Pia Wurtzbach'),
+      ('image15.jpg','Dwight Ramos'),
+      ('image16.jpg','Dwight Ramos'),
       ('<YourPic1.jpg>','<YourName>'), # CHANGE
       ('<YourPic2.jpg>','<YourName>') # CHANGE
       ]
