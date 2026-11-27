@@ -26,7 +26,7 @@
                 "dynamodb:PutItem"
             ],
             "Resource": [
-                "arn:aws:dynamodb:ap-southeast-1:015454941565:table/face_table_<YourInitials>"
+                "REPLACE WITH THE ARN OF YOUR DYNAMODB TABLE"
             ]
         },
         {
