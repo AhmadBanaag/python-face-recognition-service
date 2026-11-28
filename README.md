@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Project Setup & Installation Guide
 
 This repository contains the setup instructions for running the facial recognition project across **Windows**, **macOS**, and **Linux**.
@@ -97,3 +98,7 @@ pip install pillow-heif
 | `boto3` | AWS SDK for Python |
 | `opencv-python` | Computer vision and image processing library |
 | `pillow-heif` | HEIF/HEIC image format support for Pillow |
+=======
+# python-face-recognition-service
+This is a project-inspired from a famous trend on Tiktok, users will show a face on camera and it will recognize who that person is.  
+>>>>>>> d5d605281f948cc3fbf64f42835085703e720d2d
