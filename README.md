@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Project Setup & Installation Guide
 
 This repository contains the setup instructions for running the facial recognition project across **Windows**, **macOS**, and **Linux**.
