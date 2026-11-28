@@ -1,13 +1,17 @@
 import io
 import os
 
+
 import boto3
 from PIL import Image
 from pillow_heif import register_heif_opener
 
+
 register_heif_opener()
 
+
 s3 = boto3.resource('s3')
+
 
 # Get list of objects for indexing
 images=[('image1.jpg','Lebron James'),
@@ -26,9 +30,11 @@ images=[('image1.jpg','Lebron James'),
       ('image14.jpg','Kathryn Bernardo'),
       ('image15.jpg','Dwight Ramos'),
       ('image16.jpg','Dwight Ramos'),
-      ('<YourPic1.jpg>','<YourName>'), # CHANGE
-      ('<YourPic2.jpg>','<YourName>') # CHANGE
+      ('<YourPic1.jpg>','iam'), # CHANGE
+      ('<YourPic2.jpg>','iam') # CHANGE
       ]
+
+
 
 
 def read_as_jpeg(path):
@@ -36,6 +42,8 @@ def read_as_jpeg(path):
     stream = io.BytesIO()
     Image.open(path).convert('RGB').save(stream, format='JPEG')
     return stream.getvalue()
+
+
 
 
 # Iterate through list to upload objects to S3
